@@ -70,17 +70,25 @@
             <div id="greetingMessage"></div>
         </div>
         <script>
-            // function showGreeting() {
-            //     // Step 1: Get the name from the input field
-
-
-            //     // Step 2: Create a greeting message using a variable
-
-
-            //     // Step 3: Update the div element with the greeting message
-
-            // }
             //I'm writing the JS code to my own liking
+
+            //Variables
+            let button = document.getElementById("button");
+            let input = document.getElementById("nameInput");
+            let greetingMessage = document.getElementById("greetingMessage");
+
+            //Event Listener
+            button.addEventListener("click", showGreeting);
+
+            //Functions
+            function showGreeting(){
+                console.log("why is this running");
+                let name = input.value;
+                let greeting = `Hello ${name}`;
+                greetingMessage.innerHTML = greeting;
+
+                //This code works perfectly, and while may be more complex than what was planned, I wanted to do it this way
+            }
         </script>
     </body>
 </html>
